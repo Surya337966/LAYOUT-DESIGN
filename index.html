@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Exact Layout Replica</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 40px;
+    background: #f5e6c8;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+}
+
+.box {
+    width: 450px;
+    height: 250px;
+    border: 4px solid #c9b38c;
+    background: #f3dfb8;
+    display: flex;
+    flex-direction: column;
+}
+
+.section {
+    border: 3px solid #c9b38c;
+    background: #f3dfb8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* ---------- LEFT LAYOUT ---------- */
+.left-top {
+    height: 35%;
+}
+
+.left-bottom {
+    height: 65%;
+    display: flex;
+}
+
+.left-b {
+    flex: 2;
+}
+
+.left-c {
+    flex: 1;
+}
+
+/* ---------- RIGHT LAYOUT ---------- */
+.right-top {
+    height: 30%;
+}
+
+.right-main {
+    height: 70%;
+    display: flex;
+}
+
+.right-left {
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+}
+
+.right-b {
+    height: 45%;
+}
+
+.right-bottom {
+    height: 55%;
+    display: flex;
+}
+
+.right-c,
+.right-d,
+.right-e {
+    flex: 1;
+}
+
+.right-f {
+    flex: 1;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- LEFT STRUCTURE -->
+    <div class="box">
+        <div class="section left-top">A</div>
+        <div class="left-bottom">
+            <div class="section left-b">B</div>
+            <div class="section left-c">C</div>
+        </div>
+    </div>
+
+    <!-- RIGHT STRUCTURE (FIXED F) -->
+    <div class="box">
+        <div class="section right-top">A</div>
+
+        <div class="right-main">
+            <div class="right-left">
+                <div class="section right-b">B</div>
+                <div class="right-bottom">
+                    <div class="section right-c">C</div>
+                    <div class="section right-d">D</div>
+                    <div class="section right-e">E</div>
+                </div>
+            </div>
+
+            <div class="section right-f">F</div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
